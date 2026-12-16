@@ -274,7 +274,7 @@ input:focus, textarea:focus {
   margin: 0;
 }
 
-/* Responsive trên điện thoại di động */
+/* Mobile Responsive */
 @media (max-width: 680px) {
   .header-inner {
     justify-content: center;
