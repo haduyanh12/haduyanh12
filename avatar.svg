@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="280" viewBox="0 0 280 280">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1b4f9c"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+  <rect width="280" height="280" rx="140" fill="url(#bgGrad)"/>
+  <circle cx="140" cy="108" r="46" fill="#ffffff" fill-opacity="0.92"/>
+  <path d="M62 238c0-43 35-74 78-74s78 31 78 74" fill="#ffffff" fill-opacity="0.92"/>
+  <text x="140" y="264" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="bold" fill="#dbeafe">UTC • CNTT K67</text>
+</svg>
